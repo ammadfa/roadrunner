@@ -11,6 +11,7 @@ require (
 	github.com/joho/godotenv v1.5.1
 	github.com/olekukonko/tablewriter v1.0.8
 	github.com/roadrunner-server/amqp/v5 v5.2.2
+	github.com/roadrunner-server/amqp1 v1.0.0
 	github.com/roadrunner-server/api/v4 v4.21.0
 	github.com/roadrunner-server/app-logger/v5 v5.1.8
 	github.com/roadrunner-server/beanstalk/v5 v5.1.8
@@ -63,6 +64,8 @@ exclude (
 	go.temporal.io/api v1.26.1
 )
 
+replace github.com/roadrunner-server/amqp1 => /home/ammad/ws/amqp1
+
 require (
 	cloud.google.com/go v0.121.4 // indirect
 	cloud.google.com/go/auth v0.16.3 // indirect
@@ -70,6 +73,7 @@ require (
 	cloud.google.com/go/compute/metadata v0.7.0 // indirect
 	cloud.google.com/go/iam v1.5.2 // indirect
 	cloud.google.com/go/pubsub v1.49.0 // indirect
+	github.com/Azure/go-amqp v1.4.0 // indirect
 	github.com/andybalholm/brotli v1.2.0 // indirect
 	github.com/aws/aws-sdk-go v1.55.7 // indirect
 	github.com/aws/aws-sdk-go-v2 v1.36.6 // indirect
@@ -145,6 +149,7 @@ require (
 	github.com/quic-go/qpack v0.5.1 // indirect
 	github.com/quic-go/quic-go v0.54.0 // indirect
 	github.com/rabbitmq/amqp091-go v1.10.0 // indirect
+	github.com/rabbitmq/rabbitmq-amqp-go-client v0.1.1 // indirect
 	github.com/redis/go-redis/extra/rediscmd/v9 v9.11.0 // indirect
 	github.com/redis/go-redis/extra/redisotel/v9 v9.11.0 // indirect
 	github.com/redis/go-redis/extra/redisprometheus/v9 v9.11.0 // indirect
